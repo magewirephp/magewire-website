@@ -13,7 +13,7 @@
     <script>
         // Hide the security notice before first paint when it was already dismissed
         try {
-            if (localStorage.getItem('magewire:notice-dismissed') === '3.7.2') document.documentElement.classList.add('notice-dismissed');
+            if (localStorage.getItem('magewire:notice-dismissed') === '1.13.4') document.documentElement.classList.add('notice-dismissed');
         } catch {}
     </script>
     @include('partials.assets', ['hero' => true])

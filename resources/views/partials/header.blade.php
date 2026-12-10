@@ -22,11 +22,11 @@
                     Security
                 </span>
                 <p class="site-notice__text">
-                    <span class="site-notice__long"><strong>Magewire 3.7.2</strong> fixes a high-severity vulnerability affecting 3.0.0&ndash;3.7.1.</span>
-                    <span class="site-notice__short"><strong>3.7.2</strong>: high-severity fix.</span>
-                    <a href="https://github.com/magewirephp/magewire/releases/tag/3.7.2" target="_blank" rel="noopener" class="site-notice__link">Upgrade now&nbsp;&rarr;</a>
+                    <span class="site-notice__long"><strong>Magewire 1.13.4</strong> fixes a high-severity vulnerability affecting 1.x up to 1.13.3.</span>
+                    <span class="site-notice__short"><strong>1.13.4</strong>: high-severity 1.x fix.</span>
+                    <a href="https://github.com/magewirephp/magewire/security/advisories/GHSA-jhmg-c9pm-87m6" target="_blank" rel="noopener" class="site-notice__link">View advisory&nbsp;&rarr;</a>
                 </p>
-                <button type="button" class="site-notice__dismiss" data-notice-dismiss="3.7.2" aria-label="Dismiss security notice">
+                <button type="button" class="site-notice__dismiss" data-notice-dismiss="1.13.4" aria-label="Dismiss security notice">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg>
                 </button>
             </div>
