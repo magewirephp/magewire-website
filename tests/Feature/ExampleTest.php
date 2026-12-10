@@ -97,10 +97,10 @@ class ExampleTest extends TestCase
         $this->get('/')
             ->assertOk()
             ->assertSee('id="security-notice"', false)
-            ->assertSee('Magewire 3.7.2')
-            ->assertSee('href="https://github.com/magewirephp/magewire/releases/tag/3.7.2"', false)
-            ->assertSee('data-notice-dismiss="3.7.2"', false)
-            ->assertSee("localStorage.getItem('magewire:notice-dismissed') === '3.7.2'", false);
+            ->assertSee('Magewire 1.13.4')
+            ->assertSee('href="https://github.com/magewirephp/magewire/security/advisories/GHSA-jhmg-c9pm-87m6"', false)
+            ->assertSee('data-notice-dismiss="1.13.4"', false)
+            ->assertSee("localStorage.getItem('magewire:notice-dismissed') === '1.13.4'", false);
 
         $this->get('/why')
             ->assertOk()
